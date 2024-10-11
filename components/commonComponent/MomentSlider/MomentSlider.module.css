@@ -1,0 +1,60 @@
+/* MomentSlider.module.css */
+
+.slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.sliderContainer {
+  width: 100%;
+  overflow: hidden;
+}
+
+.sliderWrapper {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+
+.sliderItem {
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+.sliderItem img {
+  width: 100%;
+  height: auto;
+}
+
+.prevButton,
+.nextButton {
+  position: absolute;
+  top: 20%;
+  transform: translateY(-50%);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prevButton {
+  right: 9%;
+}
+
+.nextButton {
+  right: 5%;
+}
+
+@media (max-width: 1024px) {
+  .prevButton {
+    right: 10%;
+  }
+
+}
+
+@media (max-width: 767px) {
+  .prevButton {
+    right: 15%;
+  }
+
+}
